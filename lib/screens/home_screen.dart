@@ -24,7 +24,7 @@ class HomeScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Student Grade Tracker"),
+        title: const Text("Students Grade Tracker"),
         actions: [
           IconButton(
             icon: Icon(
